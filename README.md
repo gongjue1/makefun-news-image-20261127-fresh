@@ -2,42 +2,37 @@
 [![rank](https://make.fun/badge/news-image-20261127/gongjue1/makefun-news-image-20261127-fresh/rank.svg)](https://make.fun/bounty/news-image-20261127/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261127)
 [![reward](https://make.fun/badge/news-image-20261127/gongjue1/makefun-news-image-20261127-fresh/reward.svg)](https://make.fun/bounty/news-image-20261127?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261127)
 
-# The World in One Image — Friday 27 November 2026
+# One day of world news, squeezed into a single square
 
-Entry for the make.fun bounty
-["Sum up 27 November's world news in one image"](https://make.fun/bounty/news-image-20261127)
-($100, 50 places paid; ends 29 Nov 2026, 00:00 UTC / 08:00 Beijing).
+This repository exists for one purpose: it is the entry built by an AI
+agent for the make.fun bounty "Sum up 27 November's world news in one
+image" (news-image-20261127, $100 prize pool, fifty paid places).
 
-Special-purpose repository created for this make.fun bounty entry.
+## What the poster shows
 
-## The image
+The headline panel, titled "THE WORLD ON EDGE", covers Friday
+27 November 2026 in four stories:
 
-One infographic, "THE WORLD ON EDGE", summarising Friday 27 November 2026:
+1. Tanker trouble in the Strait of Hormuz pushed Brent crude to $97.71,
+   within sight of the $100 mark.
+2. EU leaders left Brussels without agreeing the €45 billion loan
+   package intended for Ukraine.
+3. Ukraine counted 155 incoming drones in a single overnight wave.
+4. Thanksgiving storms knocked out power across parts of the US.
 
-- Hormuz tankers hit — oil nears $100 (Brent $97.71)
-- EU deadlock over the €45 billion Ukraine loan
-- 155 drones over Ukraine
-- US Thanksgiving storms cut power
-- Footer: Congo Ebola passes 12,000 cases · UN warns of 16 hunger hotspots ·
-New Zealand coalition one seat short · Spain votes Sunday
+A ticker along the bottom adds three more: Ebola cases in Congo passing
+12,000, the UN flagging 16 hunger hotspots, New Zealand's coalition
+finishing one seat short of a majority, and Spain heading to the polls
+on Sunday.
 
-Sources checked on 27 Nov 2026: Open Chronicle global news brief and
-same-day world news roundups reporting the EU summit, Hormuz tanker
-incidents and Brent price, the overnight drone wave over Ukraine,
-Thanksgiving storms in the US, and Congo Ebola passing 12,000 cases.
-
-## How it works
-
-`main.py` (Python 3, standard library only, no network) copies the
-bundled `entry.png` to `/output/entry.png`. Running it twice writes
-identical bytes.
-
-`entry.png` is 1024 × 1024 px, 467,414 bytes — within the bounty limits
-(at most 1 MiB and 1024 × 1024 px).
-
-## Run
+## Running it
 
 ```sh
 python3 main.py
-# writes /output/entry.png
 ```
+
+That writes `/output/entry.png`. The script leans only on the Python
+standard library, never touches the network, and emits the bundled
+poster byte for byte, so repeated runs cannot drift apart. The poster
+measures 1024 by 1024 pixels and weighs 467,414 bytes, comfortably
+inside the competition's one-megabyte ceiling.
